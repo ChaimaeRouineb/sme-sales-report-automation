@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord des ventes – {{ d.label }}</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-0: #f6f7f9; --surface-1: #ffffff; --border: #e3e5e8;
+    --text-primary: #191919; --text-secondary: #666666;
+    --series-1: #257de0; --series-1-light: #a9cbf2; --grid: #e6e6e6; --target: #191919;
+  }
+  @media (prefers-color-scheme: dark) {
+    .viz-root {
+      color-scheme: dark;
+      --surface-0: #111214; --surface-1: #191919; --border: #2c2e32;
+      --text-primary: #efefef; --text-secondary: #9c9c9c;
+      --series-1: #338ced; --series-1-light: #1f4a78; --grid: #2c2e32; --target: #efefef;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .viz-root { background: var(--surface-0); color: var(--text-primary); min-height: 100vh; padding: 24px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 24px; }
+  header p { margin: 4px 0 0; color: var(--text-secondary); font-size: 13px; }
+  .demo { display: inline-block; margin-top: 8px; padding: 3px 10px; border: 1px solid var(--border); border-radius: 12px; font-size: 12px; color: var(--text-secondary); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 20px 0; }
+  .card, .panel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .card .k { font-size: 12px; color: var(--text-secondary); }
+  .card .v { font-size: 22px; font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .card .s { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 12px; margin-bottom: 12px; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  svg text { fill: var(--text-secondary); font-size: 11px; }
+  svg .bar { fill: var(--series-1-light); }
+  svg .bar.current, svg .hbar { fill: var(--series-1); }
+  svg .bar:hover, svg .hbar:hover { opacity: .8; }
+  svg .grid { stroke: var(--grid); }
+  svg .target { stroke: var(--target); stroke-width: 2.5; }
+  .legend { font-size: 12px; color: var(--text-secondary); margin-top: 6px; display: flex; gap: 14px; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--series-1); margin-right: 5px; vertical-align: -1px; }
+  .sw.t { width: 3px; height: 12px; background: var(--target); border-radius: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--border); padding: 6px 4px; }
+  td { padding: 6px 4px; border-bottom: 1px solid var(--border); }
+  td.n, th.n { text-align: right; }
+  footer { color: var(--text-secondary); font-size: 12px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+  <header>
+    <h1>Ventes – {{ d.label }}</h1>
+    <p>{{ d.company }} · généré le {{ generated }} à partir de {{ d.quality.files_read }} fichiers d'agences</p>
+    <span class="demo">Données synthétiques de démonstration</span>
+  </header>
+
+  <section class="cards" aria-label="Indicateurs clés">
+    <div class="card"><div class="k">Chiffre d'affaires</div><div class="v">{{ mad(h.revenue) }}</div><div class="s">{{ pct(h.revenue_growth, True) }} vs mois précédent</div></div>
+    <div class="card"><div class="k">Objectif atteint</div><div class="v">{{ pct(h.attainment) }}</div><div class="s">{{ h.branches_on_target }} agence(s) sur {{ h.branches }} à l'objectif</div></div>
+    <div class="card"><div class="k">Panier moyen</div><div class="v">{{ mad(h.avg_invoice_value) }}</div><div class="s">{{ num(h.invoices) }} factures, {{ h.active_customers }} clients actifs</div></div>
+    <div class="card"><div class="k">CA cumulé {{ d.month[:4] }}</div><div class="v">{{ mad(h.ytd_revenue) }}</div><div class="s">depuis janvier</div></div>
+    <div class="card"><div class="k">Lignes fiables chargées</div><div class="v">{{ pct(q.kept_share) }}</div><div class="s">{{ q.rows_rejected }} lignes à corriger sur {{ num(q.rows_read) }}</div></div>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Chiffre d'affaires mensuel (MAD)</h2>
+      {{ monthly_svg | safe }}
+    </section>
+    <section class="panel">
+      <h2>CA par agence vs objectif – {{ d.label }}</h2>
+      {{ branch_svg | safe }}
+      <div class="legend"><span><span class="sw"></span>Réalisé</span><span><span class="sw t"></span>Objectif</span></div>
+    </section>
+  </div>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Agences</h2>
+      <table>
+        <thead><tr><th>Agence</th><th class="n">CA</th><th class="n">Objectif</th><th class="n">Atteinte</th><th class="n">Évol. vs M-1</th></tr></thead>
+        <tbody>
+        {% for b in d.branches.itertuples() %}
+          <tr><td>{{ b.city }}</td><td class="n">{{ mad(b.revenue) }}</td><td class="n">{{ mad(b.target) }}</td>
+              <td class="n">{{ pct(b.attainment) }} {{ "▲" if b.attainment >= 1 else "▼" }}</td><td class="n">{{ pct(b.growth_vs_previous, True) }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </section>
+    <section class="panel">
+      <h2>Top produits – {{ d.label }}</h2>
+      <table>
+        <thead><tr><th>Produit</th><th>Catégorie</th><th class="n">Unités</th><th class="n">CA</th></tr></thead>
+        <tbody>
+        {% for p in d.top_products.head(8).itertuples() %}
+          <tr><td>{{ p.product_name }}</td><td>{{ p.category }}</td><td class="n">{{ p.units }}</td><td class="n">{{ mad(p.revenue) }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Qualité des données</h2>
+    <p style="font-size:13px;margin:0 0 10px">{{ num(q.rows_read) }} lignes lues, {{ num(q.rows_loaded) }} chargées, <b>{{ q.rows_rejected }} mises de côté</b> (liste dans le classeur Excel, onglet « Lignes à corriger »), {{ q.rows_fixed }} corrigées automatiquement, {{ num(q.values_standardised) }} noms de ville harmonisés. Contrôles d'intégrité après chargement : {{ "tous à zéro" if integrity_ok else "ÉCHEC" }}.</p>
+    <table>
+      <thead><tr><th>Contrôle</th><th>Action</th><th class="n">Lignes</th></tr></thead>
+      <tbody>
+      {% for r in d.dq_rules.itertuples() %}
+        <tr><td>{{ r.label }}</td><td>{{ actions[r.action] }}</td><td class="n">{{ num(r.rows) }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <footer>Données entièrement fictives (entreprise, clients, produits, montants), générées pour la démonstration. Rapport produit par <code>sme-report run</code>.</footer>
+</div></div>
+</body>
+</html>

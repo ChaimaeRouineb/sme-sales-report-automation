@@ -1,0 +1,12 @@
+flowchart LR
+    A["36 branch files<br/>Excel, CSV ';' and ','<br/>UTF-8 / Windows-1252"] --> B["Read and map columns<br/>(French / English headers)"]
+    R["products.csv<br/>targets.xlsx"] --> C
+    B --> C["Clean and validate<br/>dates, amounts, cities,<br/>codes, quantities, prices,<br/>duplicates"]
+    C -->|valid rows| D[("SQLite<br/>fact_sales, dim_product,<br/>dim_branch, sales_target")]
+    C -->|every problem| E[("dq_issue<br/>+ data_quality CSV")]
+    C -->|rejected rows| F["'Lignes à corriger' tab<br/>for the branches"]
+    D --> G["KPI SQL queries<br/>+ integrity checks"]
+    E --> G
+    G --> H["Excel workbook"]
+    G --> I["PDF report"]
+    G --> J["HTML dashboard"]

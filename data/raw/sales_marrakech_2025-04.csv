@@ -1,0 +1,140 @@
+date_vente;facture;client;ville;code_article;quantite;prix_unitaire;paiement
+01/04/2025;MAR-2504-0030;Restaurant Al Fath MAR-04;Marrakesh;AM-001;12;68,00;Chèque
+01/04/2025;MAR-2504-0030;Restaurant Al Fath MAR-04;Marakech;TH-001;24;42,00 MAD;Chèque
+2025-13-05;MAR-2504-0032;Riad Bab Al Bahr MAR-12;Marrakech;HU-001;5;89,00 MAD;Carte bancaire
+02/04/2025;MAR-2504-0032;Riad Bab Al Bahr MAR-12;MARRAKECH;DT-001;6;115,00;Carte bancaire
+02/04/2025;MAR-2504-0032;Riad Bab Al Bahr MAR-12;?;EP-003;10;39,00 MAD;Carte bancaire
+02/04/2025;MAR-2504-0032;Riad Bab Al Bahr MAR-12;Marrakech;EP-001;6;28,00 MAD;Carte bancaire
+2 avr. 2025;MAR-2504-0039;Riad Assalam MAR-02;MARRAKECH;CF-001;24;36,50 MAD;Virement
+2 avr. 2025;MAR-2504-0039;Riad Assalam MAR-02;Marrakech;TH-003;10;25,00;Virement
+02/04/2025;MAR-2504-0039;Riad Assalam MAR-02;Marrakesh;EP-004;3;22,50;Virement
+03/04/2025;MAR-2504-0005;Restaurant Oasis MAR-01;Marrakech;EP-003;-5;39,00;Espèces
+03/04/2025;MAR-2504-0005;Restaurant Oasis MAR-01;Marakech;HU-001;10;89,00 MAD;Espèces
+03/04/2025;MAR-2504-0005;Restaurant Oasis MAR-01;Marrakech;HU-002;5;14 500,00;Espèces
+03/04/2025;MAR-2504-0020;Riad Bab Al Bahr MAR-12;Marakech;TH-002;10;78,00;Espèces
+03/04/2025;MAR-2504-0020;Riad Bab Al Bahr MAR-12;;EP-001;20;28,00 MAD;Espèces
+04-04-25;MAR-2504-0009;Restaurant Al Fath MAR-04;Marrakesh;EP-003;10;39,00;Virement
+04/04/2025;MAR-2504-0024;Épicerie Majorelle MAR-24;Marakech;DT-001;10;115,00;Carte bancaire
+04-04-25;MAR-2504-0024;Épicerie Majorelle MAR-24;MARRAKECH;EP-003;1;39,00;Carte bancaire
+4 avr. 2025;MAR-2504-0024;Épicerie Majorelle MAR-24;Marrakesh;SU-001;1;21,00 MAD;Carte bancaire
+04/04/2025;MAR-2504-0024;Épicerie Majorelle MAR-24;MARRAKECH;HU-002;10;145,00;Carte bancaire
+04/04/2025;MAR-2504-0046;Supérette Al Baraka MAR-07;Marrakesh;EP-001;5;28,00;Espèces
+04/04/2025;MAR-2504-0046;Supérette Al Baraka MAR-07;Marrakech;AM-001;3;68,00;Espèces
+04-04-25;MAR-2504-0046;Supérette Al Baraka MAR-07;MARRAKECH;DT-001;20;115,00;Espèces
+6 avr. 2025;MAR-2504-0011;Hôtel Al Wifaq MAR-05;Marrakesh;DT-001;6;115,00 MAD;Carte bancaire
+06/04/2025;MAR-2504-0040;Épicerie Al Amal MAR-20;Marrakech;EP-001;4;28,00 MAD;Espèces
+06/04/2025;MAR-2504-0040;Épicerie Al Amal MAR-20;MARRAKECH;CF-002;4;129,00;Espèces
+06/04/2025;MAR-2504-0040;Épicerie Al Amal MAR-20;Marakech;CF-001;4;36,50 MAD;Espèces
+06/04/2025;MAR-2504-0040;Épicerie Al Amal MAR-20;Marrakech;TH-003;1;25,00;Espèces
+08/04/2025;MAR-2504-0013;Épicerie Majorelle MAR-24;Marakech;TH-003;10;25,00;Chèque
+08/04/2025;MAR-2504-0013;Épicerie Majorelle MAR-24;Marrakesh;TH-001;6;42,00;Chèque
+09/04/2025;MAR-2504-0025;Mini-market Les Oliviers MAR-06;Marrakech;DT-001;4;115,00 MAD;Chèque
+09/04/2025;MAR-2504-0025;Mini-market Les Oliviers MAR-06;Marrakech;DT-001;4;115,00 MAD;Chèque
+09/04/2025;MAR-2504-0025;Mini-market Les Oliviers MAR-06;MARRAKECH;HU-002;2;145,00 MAD;Chèque
+09/04/2025;MAR-2504-0025;Mini-market Les Oliviers MAR-06;Marrakesh;AM-001;12;68,00;Chèque
+09/04/2025;MAR-2504-0025;Mini-market Les Oliviers MAR-06;Marrakesh;AM-001;12;68,00;Chèque
+10/04/2025;MAR-2504-0028;Supérette Al Baraka MAR-03;Marrakech;HU-001;12;89,00;Chèque
+10/04/2025;MAR-2504-0034;Riad Zitoune MAR-21;Marrakesh;TH-001;24;42,00;Chèque
+10/04/2025;MAR-2504-0034;Riad Zitoune MAR-21;Marrakesh;CO-002;1;24,00;Chèque
+10/04/2025;MAR-2504-0034;Riad Zitoune MAR-21;MARRAKECH;CF-001;24;36,50;Chèque
+10-04-25;MAR-2504-0044;Hôtel Al Andalous MAR-14;Marrakech;EP-003;1;39,00;Virement
+10-04-25;MAR-2504-0044;Hôtel Al Andalous MAR-14;Marrakech;EP-003;1;39,00;Virement
+10/04/2025;MAR-2504-0044;Hôtel Al Andalous MAR-14;Marakech;AM-001;1;68,00 MAD;Virement
+10/04/2025;MAR-2504-0044;Hôtel Al Andalous MAR-14;Marrakech;CO-001;10;18,50;Virement
+10/04/2025;MAR-2504-0044;Hôtel Al Andalous MAR-14;Marrakech;CO-001;10;18,50;Virement
+11/04/2025;MAR-2504-0015;Mini-market Saada MAR-15;Marakech;CO-001;1;18,50;Carte bancaire
+11 avr. 2025;MAR-2504-0015;Mini-market Saada MAR-15;MARRAKECH;TH-002;3;78,00;Carte bancaire
+12/04/2025;MAR-2504-0048;Restaurant Al Fath MAR-04;Marakech;SU-001;12;21,00;Espèces
+12/04/2025;MAR-2504-0048;Restaurant Al Fath MAR-04;Marrakesh;EP-004;20;22,50;Espèces
+12/04/2025;MAR-2504-0048;Restaurant Al Fath MAR-04;Marrakech;DT-001;10;115,00;Espèces
+12/04/2025;MAR-2504-0048;Restaurant Al Fath MAR-04;Marrakech;HU-002;1;145,00 MAD;Espèces
+13/04/2025;MAR-2504-0004;Restaurant Al Andalous MAR-13;Marakech;EP-004;5;22,50;Chèque
+13/04/2025;MAR-2504-0004;Restaurant Al Andalous MAR-13;Marakech;HU-001;2;89,00;Chèque
+13/04/2025;MAR-2504-0004;Restaurant Al Andalous MAR-13;Marrakesh;EP-002;24;45,00;Chèque
+13/04/2025;MAR-2504-0004;Restaurant Al Andalous MAR-13;Marrakesh;EP-003;24;39,00;Chèque
+13/04/2025;MAR-2504-0023;Mini-market Saada MAR-15;MARRAKECH;EP-002;10;45,00;Virement
+13/04/2025;MAR-2504-0023;Mini-market Saada MAR-15;Marakech;CF-001;20;36,50;Virement
+13/04/2025;MAR-2504-0023;Mini-market Saada MAR-15;Marakech;EP-003;5;39,00;Virement
+13/04/2025;MAR-2504-0054;Restaurant Al Andalous MAR-13;Marakech;SU-001;1;21,00;Chèque
+15 avr. 2025;MAR-2504-0014;Mini-market Les Oliviers MAR-06;Marrakesh;AM-001;5;68,00;Chèque
+15 avr. 2025;MAR-2504-0021;Café Zitoune MAR-00;Marrakech;CF-002;5;129,00;Chèque
+15/04/2025;MAR-2504-0033;Hôtel Assalam MAR-17;Marrakech;EP-001;24;28,00;Carte bancaire
+15/04/2025;MAR-2504-0033;Hôtel Assalam MAR-17;Marrakech;EP-002;4;45,00;Carte bancaire
+17/04/2025;MAR-2504-0003;Restaurant Oasis MAR-01;Marakech;EP-003;3;39,00;Virement
+17/04/2025;MAR-2504-0018;Supérette Yasmine MAR-09;Marrakech;EP-003;6;39,00;Carte bancaire
+17-04-25;MAR-2504-0035;Mini-market Saada MAR-15;MARRAKECH;SU-001;10;21,00 MAD;Carte bancaire
+17/04/2025;MAR-2504-0035;Mini-market Saada MAR-15;MARRAKECH;TH-001;10;42,00;Carte bancaire
+17/04/2025;MAR-2504-0035;Mini-market Saada MAR-15;Marrakesh;AM-001;24;68,00 MAD;Carte bancaire
+17/04/2025;MAR-2504-0052;Épicerie Majorelle MAR-24;Marakech;AM-001;2;68,00;Carte bancaire
+17 avr. 2025;MAR-2504-0052;Épicerie Majorelle MAR-24;Marrakesh;CF-001;5;36,50 MAD;Carte bancaire
+19/04/2025;MAR-2504-0008;Hôtel Al Wifaq MAR-05;Marrakesh;CF-002;1;129,00;Virement
+19/04/2025;MAR-2504-0008;Hôtel Al Wifaq MAR-05;Marrakesh;HU-001;12;89,00 MAD;Virement
+19-04-25;MAR-2504-0008;Hôtel Al Wifaq MAR-05;MARRAKECH;EP-002;5;45,00;Virement
+19/04/2025;MAR-2504-0008;Hôtel Al Wifaq MAR-05;Marrakech;EP-003;3;39,00;Virement
+19/04/2025;MAR-2504-0038;Riad Al Baraka MAR-08;Marrakesh;EP-003;3;39,00;Virement
+19/04/2025;MAR-2504-0038;Riad Al Baraka MAR-08;Marrakech;AM-001;12;68,00;Virement
+19/04/2025;MAR-2504-0038;Riad Al Baraka MAR-08;Marrakesh;DT-001;2;115,00;Virement
+19 avr. 2025;MAR-2504-0038;Riad Al Baraka MAR-08;MARRAKECH;HU-001;2;89,00;Virement
+20 avr. 2025;MAR-2504-0037;Épicerie Majorelle MAR-24;Marakech;DT-001;12;115,00;Carte bancaire
+20-04-25;MAR-2504-0037;Épicerie Majorelle MAR-24;Marrakech;EP-003;1;39,00;Carte bancaire
+20/04/2025;MAR-2504-0037;Épicerie Majorelle MAR-24;Marrakesh;HU-001;4;89,00;Carte bancaire
+20/04/2025;MAR-2504-0037;Épicerie Majorelle MAR-24;Marrakesh;HU-001;4;89,00;Carte bancaire
+20-04-25;MAR-2504-0037;Épicerie Majorelle MAR-24;Marrakesh;EP-001;24;28,00;Carte bancaire
+21/04/2025;MAR-2504-0001;Riad Bab Al Bahr MAR-12;MARRAKECH;EP-001;1;28,00;Espèces
+21/04/2025;MAR-2504-0001;Riad Bab Al Bahr MAR-12;Marrakesh;TH-002;5;78,00;Espèces
+21/04/2025;MAR-2504-0001;Riad Bab Al Bahr MAR-12;MARRAKECH;EP-003;20;39,00;Espèces
+21/04/2025;MAR-2504-0001;Riad Bab Al Bahr MAR-12;Marakech;TH-003;20;25,00;Espèces
+21-04-25;MAR-2504-0043;Hôtel Assalam MAR-17;Marrakech;DT-001;6;115,00;Virement
+21/04/2025;MAR-2504-0043;Hôtel Assalam MAR-17;Marrakech;EP-004;3;22,50;Virement
+21/04/2025;MAR-2504-0043;Hôtel Assalam MAR-17;Marrakesh;EP-002;24;45,00;Virement
+22/04/2025;MAR-2504-0007;Café Zitoune MAR-00;Marrakesh;CO-001;20;18,50;Espèces
+22/04/2025;MAR-2504-0049;Hôtel Oasis MAR-18;Marrakesh;CF-002;2;129,00 MAD;Espèces
+22/04/2025;MAR-2504-0049;Hôtel Oasis MAR-18;Marrakech;TH-003;4;25,00;Espèces
+23/04/2025;MAR-2504-0051;Restaurant Al Fath MAR-04;Marakech;EP-002;3;45,00;Carte bancaire
+23/04/2025;MAR-2504-0051;Restaurant Al Fath MAR-04;Marrakech;XX-999;20;89,00;Carte bancaire
+23/04/2025;MAR-2504-0051;Restaurant Al Fath MAR-04;MARRAKECH;CO-002;12;24,00 MAD;Carte bancaire
+23/04/2025;MAR-2504-0051;Restaurant Al Fath MAR-04;Marrakesh;DT-001;24;115,00;Carte bancaire
+24-04-25;MAR-2504-0010;Hôtel Assalam MAR-17;MARRAKECH;CO-002;;24,00 MAD;Chèque
+24 avr. 2025;MAR-2504-0010;Hôtel Assalam MAR-17;MARRAKECH;AM-001;3;68,00 MAD;Chèque
+24/04/2025;MAR-2504-0016;Hôtel Al Andalous MAR-14;Marakech;TH-003;3;25,00;Chèque
+24/04/2025;MAR-2504-0029;Hôtel Zitoune MAR-11;Marrakech;CO-001;10;18,50;Espèces
+24/04/2025;MAR-2504-0036;Supérette Al Wifaq MAR-10;MARRAKECH;TH-003;10;25,00;Virement
+24/04/2025;MAR-2504-0036;Supérette Al Wifaq MAR-10;Marrakesh;CF-001;20;36,50;Virement
+24/04/2025;MAR-2504-0036;Supérette Al Wifaq MAR-10;Marrakesh;EP-004;12;22,50;Virement
+24/04/2025;MAR-2504-0036;Supérette Al Wifaq MAR-10;Marrakech;AM-001;1;68,00 MAD;Virement
+25 avr. 2025;MAR-2504-0026;Mini-market Les Oliviers MAR-06;Marrakesh;EP-003;5;39,00;Espèces
+25/04/2025;MAR-2504-0026;Mini-market Les Oliviers MAR-06;Marrakesh;TH-003;24;25,00;Espèces
+25/04/2025;MAR-2504-0026;Mini-market Les Oliviers MAR-06;Marrakesh;TH-003;24;25,00;Espèces
+25/04/2025;MAR-2504-0031;Supérette Al Baraka MAR-07;Marrakesh;AM-001;2;68,00;Chèque
+25/04/2025;MAR-2504-0031;Supérette Al Baraka MAR-07;Marrakech;EP-002;2;45,00;Chèque
+25/04/2025;MAR-2504-0031;Supérette Al Baraka MAR-07;Marakech;SU-001;2;;Chèque
+26/04/2025;MAR-2504-0006;Supérette Al Baraka MAR-07;Marrakesh;TH-001;6;42,00 MAD;Espèces
+26 avr. 2025;MAR-2504-0006;Supérette Al Baraka MAR-07;Marakech;CF-001;2;36,50;Espèces
+26-04-25;MAR-2504-0006;Supérette Al Baraka MAR-07;Marrakesh;CF-002;24;129,00 MAD;Espèces
+26/04/2025;MAR-2504-0006;Supérette Al Baraka MAR-07;MARRAKECH;TH-003;12;25,00 MAD;Espèces
+26/04/2025;MAR-2504-0012;Mini-market Saada MAR-15;MARRAKECH;EP-003;6;39,00 MAD;Espèces
+26-04-25;MAR-2504-0012;Mini-market Saada MAR-15;Marrakesh;CF-001;20;36,50 MAD;Espèces
+26/04/2025;MAR-2504-0019;Épicerie Majorelle MAR-24;Marrakech;AM-001;12;68,00;Carte bancaire
+26/04/2025;MAR-2504-0027;Riad Al Baraka MAR-08;Marrakech;AM-001;6;68,00 MAD;Carte bancaire
+26-04-25;MAR-2504-0027;Riad Al Baraka MAR-08;MARRAKECH;DT-001;2;115,00 MAD;Carte bancaire
+26/04/2025;MAR-2504-0027;Riad Al Baraka MAR-08;Marrakech;CF-002;1;129,00;Carte bancaire
+26/04/2025;MAR-2504-0041;Hôtel Assalam MAR-17;Marakech;EP-004;10;22,50 MAD;Virement
+26/04/2025;MAR-2504-0041;Hôtel Assalam MAR-17;MARRAKECH;CF-002;1;129,00;Virement
+26/04/2025;MAR-2504-0042;Restaurant Oasis MAR-01;MARRAKECH;EP-004;1;22,50 MAD;Espèces
+26 avr. 2025;MAR-2504-0042;Restaurant Oasis MAR-01;MARRAKECH;CO-001;10;18,50;Espèces
+26/04/2025;MAR-2504-0042;Restaurant Oasis MAR-01;Marrakech;CF-001;24;36,50 MAD;Espèces
+26/04/2025;MAR-2504-0042;Restaurant Oasis MAR-01;MARRAKECH;HU-002;6;145,00;Espèces
+26 avr. 2025;MAR-2504-0047;Café Saada MAR-19;Marrakesh;DT-001;5;115,00;Chèque
+26/04/2025;MAR-2504-0047;Café Saada MAR-19;Marrakech;EP-002;3;45,00;Chèque
+26-04-25;MAR-2504-0053;Hôtel Oasis MAR-18;Marrakech;SU-001;2;21,00;Chèque
+26-04-25;MAR-2504-0053;Hôtel Oasis MAR-18;MARRAKECH;TH-003;12;25,00;Chèque
+26-04-25;MAR-2504-0053;Hôtel Oasis MAR-18;MARRAKECH;TH-003;12;25,00;Chèque
+26/04/2025;MAR-2504-0053;Hôtel Oasis MAR-18;Marrakesh;HU-001;24;89,00;Chèque
+28/04/2025;MAR-2504-0002;Riad Zitoune MAR-21;MARRAKECH;HU-001;2;89,00;Carte bancaire
+28 avr. 2025;MAR-2504-0045;Mini-market Saada MAR-15;Marakech;HU-001;6;89,00 MAD;Chèque
+28/04/2025;MAR-2504-0045;Mini-market Saada MAR-15;MARRAKECH;EP-004;4;22,50;Chèque
+28 avr. 2025;MAR-2504-0045;Mini-market Saada MAR-15;Marakech;EP-003;2;39,00;Chèque
+29/04/2025;MAR-2504-0050;Hôtel Al Andalous MAR-14;Marrakesh;TH-003;24;25,00;Carte bancaire
+30/04/2025;MAR-2504-0017;Supérette Al Baraka MAR-03;Marrakech;TH-003;6;25,00;Virement
+30/04/2025;MAR-2504-0017;Supérette Al Baraka MAR-03;Marakech;HU-001;6;89,00 MAD;Virement
+30 avr. 2025;MAR-2504-0022;Épicerie Assalam MAR-16;MARRAKECH;HU-002;2;145,00;Carte bancaire

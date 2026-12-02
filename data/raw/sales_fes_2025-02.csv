@@ -1,0 +1,132 @@
+date_vente;facture;client;ville;code_article;quantite;prix_unitaire;paiement
+01-02-25;FES-2502-0036;Riad Atlas FES-03;fès;TH-002;5;78,00 MAD;Chèque
+02/02/2025;FES-2502-0016;Supérette Saada FES-01;Fez;EP-002;3;45,00;Carte bancaire
+02/02/2025;FES-2502-0016;Supérette Saada FES-01;Fez;CF-002;24;129,00 MAD;Carte bancaire
+02/02/2025;FES-2502-0016;Supérette Saada FES-01;Fes;CF-001;5;36,50;Carte bancaire
+02/02/2025;FES-2502-0016;Supérette Saada FES-01;Fes;AM-001;20;68,00;Carte bancaire
+02/02/2025;FES-2502-0039;Riad Nour FES-19;Fes;CO-002;10;24,00;Chèque
+02/02/2025;FES-2502-0039;Riad Nour FES-19;Fès;EP-002;;45,00;Chèque
+03/02/2025;FES-2502-0042;Restaurant Al Wifaq FES-06;FES;CO-002;10;2 400,00 MAD;Carte bancaire
+03/02/2025;FES-2502-0042;Restaurant Al Wifaq FES-06;Fès;AM-001;2;68,00;Carte bancaire
+03-02-25;FES-2502-0047;Café Majorelle FES-16;Fes;HU-002;24;145,00 MAD;Chèque
+04/02/2025;FES-2502-0002;Restaurant Zitoune FES-14;fès;EP-001;4;28,00;Carte bancaire
+04/02/2025;FES-2502-0002;Restaurant Zitoune FES-14;Fès;TH-002;6;78,00;Carte bancaire
+4 févr. 2025;FES-2502-0004;Café Majorelle FES-16;fès;EP-004;6;22,50;Chèque
+4 févr. 2025;FES-2502-0018;Mini-market Oasis FES-15;FES;TH-002;-5;78,00;Espèces
+04/02/2025;FES-2502-0048;Restaurant Al Wifaq FES-06;Fez;TH-002;24;78,00 MAD;Carte bancaire
+4 févr. 2025;FES-2502-0048;Restaurant Al Wifaq FES-06;FES;AM-001;20;68,00;Carte bancaire
+4 févr. 2025;FES-2502-0048;Restaurant Al Wifaq FES-06;Fes;CO-001;1;18,50;Carte bancaire
+04-02-25;FES-2502-0052;Riad Nour FES-19;Fez;CO-002;10;24,00;Espèces
+04/02/2025;FES-2502-0052;Riad Nour FES-19;Fes;TH-001;12;42,00;Espèces
+04-02-25;FES-2502-0052;Riad Nour FES-19;FES;TH-002;-5;78,00;Espèces
+4 févr. 2025;FES-2502-0052;Riad Nour FES-19;Fes;CF-002;4;129,00 MAD;Espèces
+05-02-25;FES-2502-0006;Restaurant Zitoune FES-14;FES;DT-001;20;115,00;Virement
+05/02/2025;FES-2502-0006;Restaurant Zitoune FES-14;Fez;HU-002;4;145,00;Virement
+05/02/2025;FES-2502-0006;Restaurant Zitoune FES-14;Fes;TH-002;24;78,00;Virement
+5 févr. 2025;FES-2502-0006;Restaurant Zitoune FES-14;fès;EP-004;12;22,50 MAD;Virement
+05/02/2025;FES-2502-0012;Riad Majorelle FES-18;fès;EP-003;1;39,00;Espèces
+05/02/2025;FES-2502-0037;Riad Al Amal FES-09;fès;TH-003;5;25,00;Chèque
+05/02/2025;FES-2502-0037;Riad Al Amal FES-09;Fès;CO-001;3;18,50;Chèque
+05/02/2025;FES-2502-0041;Supérette Zitoune FES-23;Fès;CF-002;4;129,00;Virement
+05/02/2025;FES-2502-0041;Supérette Zitoune FES-23;Fez;EP-002;5;45,00;Virement
+05/02/2025;FES-2502-0041;Supérette Zitoune FES-23;Fes;EP-004;5;22,50 MAD;Virement
+5 févr. 2025;FES-2502-0043;Riad Yasmine FES-08;Fez;CO-001;10;18,50;Carte bancaire
+05/02/2025;FES-2502-0043;Riad Yasmine FES-08;Fès;EP-003;12;39,00 MAD;Carte bancaire
+05/02/2025;FES-2502-0043;Riad Yasmine FES-08;Fès;EP-001;10;28,00;Carte bancaire
+05/02/2025;FES-2502-0051;Supérette Les Oliviers FES-02;FES;EP-003;4;39,00;Espèces
+07-02-25;FES-2502-0009;Café Assalam FES-05;Fes;CO-002;6;24,00;Virement
+07/02/2025;FES-2502-0009;Café Assalam FES-05;Fez;CF-001;4;36,50 MAD;Virement
+07/02/2025;FES-2502-0009;Café Assalam FES-05;fès;EP-003;24;39,00 MAD;Virement
+07/02/2025;FES-2502-0009;Café Assalam FES-05;Fez;TH-002;20;78,00;Virement
+07/02/2025;FES-2502-0030;Riad Al Fath FES-04;Fes;DT-001;3;115,00;Espèces
+07/02/2025;FES-2502-0030;Riad Al Fath FES-04;Fes;AM-001;5;68,00 MAD;Espèces
+07/02/2025;FES-2502-0030;Riad Al Fath FES-04;Fès;EP-004;6;22,50 MAD;Espèces
+07-02-25;FES-2502-0035;Restaurant Al Wifaq FES-06;Fès;AM-001;5;68,00;Espèces
+09/02/2025;FES-2502-0019;Mini-market Oasis FES-15;fès;EP-004;4;22,50;Espèces
+09/02/2025;FES-2502-0040;Restaurant Al Wifaq FES-06;fès;SU-001;6;21,00;Chèque
+09-02-25;FES-2502-0040;Restaurant Al Wifaq FES-06;fès;HU-002;24;145,00;Chèque
+10/02/2025;FES-2502-0028;Épicerie Assalam FES-11;FES;CF-001;1;36,50;Chèque
+10/02/2025;FES-2502-0028;Épicerie Assalam FES-11;Fes;CF-002;3;129,00;Chèque
+10/02/2025;FES-2502-0028;Épicerie Assalam FES-11;Fez;HU-002;10;145,00;Chèque
+10/02/2025;FES-2502-0028;Épicerie Assalam FES-11;Fes;EP-004;4;22,50;Chèque
+10/02/2025;FES-2502-0034;Hôtel Al Andalous FES-12;Fès;DT-001;1;115,00;Chèque
+11/02/2025;FES-2502-0023;Riad Majorelle FES-18;fès;AM-001;10;68,00;Virement
+11/02/2025;FES-2502-0024;Café Assalam FES-05;FES;TH-003;1;25,00;Virement
+11/02/2025;FES-2502-0024;Café Assalam FES-05;FES;AM-001;24;68,00 MAD;Virement
+11 févr. 2025;FES-2502-0024;Café Assalam FES-05;FES;HU-002;6;145,00 MAD;Virement
+11/02/2025;FES-2502-0031;Riad Al Fath FES-04;fès;HU-001;24;89,00;Carte bancaire
+11/02/2025;FES-2502-0031;Riad Al Fath FES-04;Fez;CF-001;20;36,50;Carte bancaire
+11/02/2025;FES-2502-0031;Riad Al Fath FES-04;Fès;TH-001;6;42,00;Carte bancaire
+11/02/2025;FES-2502-0031;Riad Al Fath FES-04;Fès;TH-001;6;42,00;Carte bancaire
+12 févr. 2025;FES-2502-0008;Supérette Al Fath FES-21;FES;TH-003;12;25,00;Virement
+12/02/2025;FES-2502-0008;Supérette Al Fath FES-21;Fez;TH-002;1;78,00 MAD;Virement
+14/02/2025;FES-2502-0015;Mini-market Nour FES-10;Fès;SU-001;12;21,00 MAD;Virement
+14/02/2025;FES-2502-0015;Mini-market Nour FES-10;FES;EP-004;5;22,50;Virement
+14/02/2025;FES-2502-0015;Mini-market Nour FES-10;Fès;EP-001;6;28,00 MAD;Virement
+14/02/2025;FES-2502-0015;Mini-market Nour FES-10;fès;TH-001;2;42,00;Virement
+14-02-25;FES-2502-0044;Riad Majorelle FES-18;Fès;SU-001;2;21,00;Espèces
+15/02/2025;FES-2502-0011;Supérette Les Oliviers FES-02;Fez;EP-002;3;45,00;Virement
+15/02/2025;FES-2502-0011;Supérette Les Oliviers FES-02;Fès;TH-002;5;78,00;Virement
+15/02/2025;FES-2502-0011;Supérette Les Oliviers FES-02;Fes;CF-002;24;129,00 MAD;Virement
+15/02/2025;FES-2502-0011;Supérette Les Oliviers FES-02;Fès;AM-001;2;68,00;Virement
+15/02/2025;FES-2502-0013;Mini-market Majorelle FES-24;FES;AM-001;20;68,00;Chèque
+15/02/2025;FES-2502-0014;Riad Al Amal FES-09;Fes;TH-003;6;25,00 MAD;Chèque
+15/02/2025;FES-2502-0027;Riad Nour FES-19;Fes;AM-001;12;68,00;Chèque
+15 févr. 2025;FES-2502-0027;Riad Nour FES-19;Fès;CF-002;1;129,00;Chèque
+15/02/2025;FES-2502-0027;Riad Nour FES-19;Fez;EP-001;6;28,00;Chèque
+15/02/2025;FES-2502-0027;Riad Nour FES-19;Fez;EP-001;6;28,00;Chèque
+16/02/2025;FES-2502-0025;Supérette Atlas FES-20;Fez;EP-003;1;39,00;Espèces
+16/02/2025;FES-2502-0025;Supérette Atlas FES-20;Fès;AM-001;24;68,00;Espèces
+16 févr. 2025;FES-2502-0025;Supérette Atlas FES-20;FES;TH-002;5;78,00;Espèces
+16/02/2025;FES-2502-0025;Supérette Atlas FES-20;Fès;TH-001;4;42,00 MAD;Espèces
+16/02/2025;FES-2502-0033;Supérette Zitoune FES-23;Fès;CF-002;20;129,00 MAD;Virement
+17/09/2026;FES-2502-0033;Supérette Zitoune FES-23;fès;EP-004;3;22,50;Virement
+16 févr. 2025;FES-2502-0033;Supérette Zitoune FES-23;Fès;AM-001;5;68,00;Virement
+16/02/2025;FES-2502-0033;Supérette Zitoune FES-23;Fès;HU-001;12;89,00 MAD;Virement
+17/02/2025;FES-2502-0010;Restaurant Zitoune FES-14;Fes;CF-002;3;129,00 MAD;Chèque
+17/02/2025;FES-2502-0010;Restaurant Zitoune FES-14;fès;SU-001;4;21,00;Chèque
+17/02/2025;FES-2502-0010;Restaurant Zitoune FES-14;FES;EP-004;6;22,50 MAD;Chèque
+17/02/2025;FES-2502-0010;Restaurant Zitoune FES-14;Fès;TH-002;10;78,00;Chèque
+17/02/2025;FES-2502-0026;Riad Yasmine FES-08;fès;CF-001;5;36,50 MAD;Virement
+17-02-25;FES-2502-0026;Riad Yasmine FES-08;FES;TH-002;6;78,00;Virement
+19 févr. 2025;FES-2502-0046;Restaurant Al Wifaq FES-06;Fez;CF-002;12;129,00;Espèces
+19 févr. 2025;FES-2502-0046;Restaurant Al Wifaq FES-06;fès;EP-002;20;45,00 MAD;Espèces
+19/02/2025;FES-2502-0046;Restaurant Al Wifaq FES-06;fès;HU-002;12;145,00;Espèces
+19/02/2025;FES-2502-0046;Restaurant Al Wifaq FES-06;fès;TH-001;1;42,00;Espèces
+20/02/2025;FES-2502-0017;Riad Nour FES-19;Fez;TH-002;4;78,00;Carte bancaire
+20/02/2025;FES-2502-0020;Épicerie Assalam FES-11;FES;CO-002;5;24,00 MAD;Carte bancaire
+20 févr. 2025;FES-2502-0020;Épicerie Assalam FES-11;fès;TH-002;0;78,00 MAD;Carte bancaire
+20-02-25;FES-2502-0020;Épicerie Assalam FES-11;Fes;CF-001;4;36,50 MAD;Carte bancaire
+31/02/2025;FES-2502-0020;Épicerie Assalam FES-11;Fes;CO-001;3;18,50 MAD;Carte bancaire
+22/02/2025;FES-2502-0007;Riad Nour FES-19;Fez;AM-001;5;68,00;Chèque
+22/02/2025;FES-2502-0007;Riad Nour FES-19;Fès;CF-001;5;36,50 MAD;Chèque
+22-02-25;FES-2502-0007;Riad Nour FES-19;FES;TH-002;2;78,00 MAD;Chèque
+22/02/2025;FES-2502-0029;Mini-market Majorelle FES-13;Fès;TH-001;10;42,00 MAD;Chèque
+22 févr. 2025;FES-2502-0029;Mini-market Majorelle FES-13;Fez;CF-001;6;36,50;Chèque
+22 févr. 2025;FES-2502-0029;Mini-market Majorelle FES-13;Fez;HU-001;4;89,00;Chèque
+22/02/2025;FES-2502-0029;Mini-market Majorelle FES-13;Fez;CO-001;2;18,50 MAD;Chèque
+23/02/2025;FES-2502-0005;Supérette Les Oliviers FES-02;Fès;EP-001;24;28,00;Carte bancaire
+23/02/2025;FES-2502-0005;Supérette Les Oliviers FES-02;FES;DT-001;12;115,00;Carte bancaire
+23 févr. 2025;FES-2502-0005;Supérette Les Oliviers FES-02;FES;TH-003;2;25,00;Carte bancaire
+23 févr. 2025;FES-2502-0022;Supérette Les Oliviers FES-02;fès;EP-003;2;39,00 MAD;Carte bancaire
+23/02/2025;FES-2502-0022;Supérette Les Oliviers FES-02;fès;TH-003;3;25,00;Carte bancaire
+23/02/2025;FES-2502-0022;Supérette Les Oliviers FES-02;Fès;EP-001;3;28,00;Carte bancaire
+23/02/2025;FES-2502-0049;Mini-market Nour FES-10;FES;CF-002;3;129,00;Virement
+23 févr. 2025;FES-2502-0049;Mini-market Nour FES-10;Fez;CF-001;5;36,50;Virement
+23-02-25;FES-2502-0049;Mini-market Nour FES-10;fès;HU-002;5;145,00 MAD;Virement
+23 févr. 2025;FES-2502-0049;Mini-market Nour FES-10;Fez;SU-001;1;21,00;Virement
+24 févr. 2025;FES-2502-0038;Mini-market Nour FES-10;Fes;HU-001;4;89,00;Carte bancaire
+25/02/2025;FES-2502-0045;Mini-market Majorelle FES-13;FES;CO-001;24;18,50 MAD;Chèque
+25/02/2025;FES-2502-0045;Mini-market Majorelle FES-13;fès;TH-003;20;25,00 MAD;Chèque
+26/02/2025;FES-2502-0021;Mini-market Nour FES-10;Fès;HU-001;2;89,00;Chèque
+26/02/2025;FES-2502-0021;Mini-market Nour FES-10;FES;CO-001;3;18,50;Chèque
+26-02-25;FES-2502-0021;Mini-market Nour FES-10;fès;TH-001;20;42,00 MAD;Chèque
+26/02/2025;FES-2502-0050;Riad Nour FES-19;FES;TH-003;1;25,00;Virement
+27-02-25;FES-2502-0003;Supérette Al Fath FES-21;Fez;EP-004;1;22,50;Espèces
+27/02/2025;FES-2502-0032;Supérette Les Oliviers FES-02;Fez;DT-001;6;115,00 MAD;Espèces
+27/02/2025;FES-2502-0032;Supérette Les Oliviers FES-02;fès;HU-001;5;89,00 MAD;Espèces
+27/02/2025;FES-2502-0032;Supérette Les Oliviers FES-02;Fès;CO-002;2;24,00 MAD;Espèces
+27/02/2025;FES-2502-0032;Supérette Les Oliviers FES-02;FES;SU-001;1;21,00;Espèces
+28/02/2025;FES-2502-0001;Supérette Saada FES-01;FES;CF-001;1;;Espèces
+28/02/2025;FES-2502-0001;Supérette Saada FES-01;Fez;TH-001;1;42,00 MAD;Espèces
+28/02/2025;FES-2502-0001;Supérette Saada FES-01;Fes;AM-001;3;68,00;Espèces

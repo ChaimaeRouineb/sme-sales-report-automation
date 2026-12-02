@@ -1,0 +1,92 @@
+date,invoice_no,customer,city,product_code,qty,unit_price_mad,payment_method
+2025-06-01,AGA-2506-0016,Supérette Les Oliviers AGA-05,agadir,DT-001,6,MAD 115.00,Espèces
+2025/06/01,AGA-2506-0016,Supérette Les Oliviers AGA-05,agadir,CF-002,20,129.00,Espèces
+2025-06-01,AGA-2506-0016,Supérette Les Oliviers AGA-05,Agadir,HU-002,1,145.00,Espèces
+2025-06-01,AGA-2506-0033,Mini-market Assalam AGA-21,agadir,TH-001,1,42.00,Espèces
+2025-06-03,AGA-2506-0003,Supérette Les Oliviers AGA-05,Agadir,EP-002,24,45.00,Virement
+2025-06-03,AGA-2506-0003,Supérette Les Oliviers AGA-05,AGADIR,CF-002,4,129.00,Virement
+2025-06-03,AGA-2506-0003,Supérette Les Oliviers AGA-05,AGADIR,SU-001,10,21.00,Virement
+2025-06-04,AGA-2506-0009,Restaurant Les Oliviers AGA-02,AGADIR,HU-001,6,89.00,Virement
+2025-06-04,AGA-2506-0038,Mini-market Assalam AGA-21,agadir,CO-001,2,18.50,Chèque
+2025-06-06,AGA-2506-0020,Supérette Les Oliviers AGA-05,agadir,CO-001,20,18.50,Virement
+2025-06-06,AGA-2506-0020,Supérette Les Oliviers AGA-05,agadir,TH-003,20,MAD 25.00,Virement
+2025-06-06,AGA-2506-0020,Supérette Les Oliviers AGA-05,agadir,CF-002,2,129.00,Virement
+2025-06-08,AGA-2506-0004,Hôtel Oasis AGA-16,AGADIR,AM-001,12,68.00,Carte bancaire
+2025-06-08,AGA-2506-0007,Café Al Amal AGA-09,AGADIR,AM-001,24,68.00,Carte bancaire
+2025-06-08,AGA-2506-0007,Café Al Amal AGA-09,agadir,CF-002,4,129.00,Carte bancaire
+2025-06-08,AGA-2506-0007,Café Al Amal AGA-09,agadir,TH-003,3,25.00,Carte bancaire
+2025-06-09,AGA-2506-0010,Riad Atlas AGA-00,agadir,CF-002,4,MAD 129.00,Virement
+2025-06-09,AGA-2506-0010,Riad Atlas AGA-00,agadir,EP-003,2,39.00,Virement
+,AGA-2506-0010,Riad Atlas AGA-00,agadir,DT-001,3,115.00,Virement
+2025-06-09,AGA-2506-0010,Riad Atlas AGA-00,agadir,CF-001,6,36.50,Virement
+2025-06-09,AGA-2506-0029,Café Al Andalous AGA-15,Agadir,HU-001,24,89.00,Carte bancaire
+2025-06-09,AGA-2506-0029,Café Al Andalous AGA-15,agadir,TH-001,4,42.00,Carte bancaire
+2025-06-09,AGA-2506-0029,Café Al Andalous AGA-15,agadir,TH-003,12,25.00,Carte bancaire
+2025-06-10,AGA-2506-0022,Restaurant Les Oliviers AGA-02,AGADIR,CF-001,24,MAD 36.50,Espèces
+2025-06-10,AGA-2506-0022,Restaurant Les Oliviers AGA-02,AGADIR,TH-002,2,78.00,Espèces
+2025-06-10,AGA-2506-0022,Restaurant Les Oliviers AGA-02,Agadir,HU-002,1,MAD 145.00,Espèces
+2025-06-12,AGA-2506-0014,Café Al Andalous AGA-12,agadir,EP-003,6,39.00,Carte bancaire
+2025-06-13,AGA-2506-0002,Café Al Andalous AGA-08,Agadir,TH-002,6,78.00,Virement
+2025-06-13,AGA-2506-0008,Riad Atlas AGA-00,agadir,AM-001,3,MAD 68.00,Virement
+2025/06/13,AGA-2506-0008,Riad Atlas AGA-00,agadir,TH-001,24,42.00,Virement
+2025-06-13,AGA-2506-0008,Riad Atlas AGA-00,Agadir,HU-001,6,89.00,Virement
+2025-06-13,AGA-2506-0013,Supérette Al Wifaq AGA-03,agadir,CF-001,3,36.50,Carte bancaire
+2025-06-13,AGA-2506-0013,Supérette Al Wifaq AGA-03,AGADIR,EP-002,2,45.00,Carte bancaire
+2025/06/13,AGA-2506-0013,Supérette Al Wifaq AGA-03,Agadir,HU-001,12,89.00,Carte bancaire
+2025-06-13,AGA-2506-0021,Café Al Amal AGA-09,Agadir,EP-003,12,39.00,Virement
+2025-06-13,AGA-2506-0021,Café Al Amal AGA-09,AGADIR,CF-002,10,129.00,Virement
+2025-06-13,AGA-2506-0021,Café Al Amal AGA-09,Agadir,TH-002,6,,Virement
+2025-06-13,AGA-2506-0026,Supérette Les Oliviers AGA-05,Agadir,TH-001,24,42.00,Chèque
+2025-06-13,AGA-2506-0026,Supérette Les Oliviers AGA-05,agadir,SU-001,2,21.00,Chèque
+2025/06/14,AGA-2506-0030,Café Yasmine AGA-06,AGADIR,SU-001,,21.00,Chèque
+2025/06/14,AGA-2506-0030,Café Yasmine AGA-06,AGADIR,HU-002,20,145.00,Chèque
+2025-06-14,AGA-2506-0032,Café Al Wifaq AGA-24,agadir,TH-001,20,42.00,Carte bancaire
+2025-06-15,AGA-2506-0006,Restaurant Al Fath AGA-10,AGADIR,AM-001,5,68.00,Virement
+2025-06-15,AGA-2506-0012,Épicerie Al Wifaq AGA-23,agadir,DT-001,3,MAD 115.00,Chèque
+2025-06-15,AGA-2506-0012,Épicerie Al Wifaq AGA-23,agadir,EP-002,3,45.00,Chèque
+2025-06-15,AGA-2506-0012,Épicerie Al Wifaq AGA-23,AGADIR,EP-001,5,28.00,Chèque
+2025-06-15,AGA-2506-0025,Riad Al Baraka AGA-20,agadir,DT-001,2,115.00,Espèces
+2025-06-15,AGA-2506-0025,Riad Al Baraka AGA-20,agadir,EP-003,6,MAD 39.00,Espèces
+2025-06-15,AGA-2506-0031,Café Al Wifaq AGA-19,agadir,EP-003,10,39.00,Espèces
+2025-06-15,AGA-2506-0031,Café Al Wifaq AGA-19,Agadir,EP-004,6,22.50,Espèces
+2025-06-15,AGA-2506-0035,Riad Oasis AGA-11,agadir,AM-001,3,MAD 68.00,Virement
+2025-06-15,AGA-2506-0035,Riad Oasis AGA-11,agadir,HU-002,1,145.00,Virement
+2025-06-15,AGA-2506-0035,Riad Oasis AGA-11,Agadir,TH-003,4,MAD 25.00,Virement
+2025-06-15,AGA-2506-0035,Riad Oasis AGA-11,AGADIR,CO-002,1,MAD 24.00,Virement
+2025-06-15,AGA-2506-0036,Café Al Andalous AGA-12,AGADIR,SU-001,24,21.00,Espèces
+2025-06-16,AGA-2506-0017,Restaurant Les Oliviers AGA-02,Agadir,DT-001,2,115.00,Carte bancaire
+2025-06-16,AGA-2506-0017,Restaurant Les Oliviers AGA-02,AGADIR,EP-004,4,MAD 22.50,Carte bancaire
+2025-06-16,AGA-2506-0017,Restaurant Les Oliviers AGA-02,AGADIR,CF-002,20,129.00,Carte bancaire
+2025-06-17,AGA-2506-0011,Café Al Andalous AGA-15,AGADIR,CO-002,1,24.00,Virement
+2025-06-17,AGA-2506-0011,Café Al Andalous AGA-15,AGADIR,EP-002,5,45.00,Virement
+2025-06-17,AGA-2506-0011,Café Al Andalous AGA-15,Agadir,CF-001,2,36.50,Virement
+2025-06-17,AGA-2506-0011,Café Al Andalous AGA-15,AGADIR,CF-002,24,129.00,Virement
+2025-06-18,AGA-2506-0019,Épicerie Les Oliviers AGA-04,agadir,CO-001,5,MAD 18.50,Virement
+2025-06-18,AGA-2506-0019,Épicerie Les Oliviers AGA-04,agadir,HU-001,20,MAD 89.00,Virement
+2025-06-20,AGA-2506-0005,Supérette Les Oliviers AGA-05,AGADIR,AM-001,5,68.00,Virement
+2025-06-20,AGA-2506-0005,Supérette Les Oliviers AGA-05,AGADIR,TH-003,2,25.00,Virement
+2025-06-20,AGA-2506-0005,Supérette Les Oliviers AGA-05,agadir,CF-002,10,MAD 129.00,Virement
+2025-06-21,AGA-2506-0023,Café Al Andalous AGA-15,Agadir,EP-003,2,MAD 39.00,Chèque
+2025-06-21,AGA-2506-0023,Café Al Andalous AGA-15,Agadir,HU-001,3,MAD 89.00,Chèque
+2025-06-21,AGA-2506-0023,Café Al Andalous AGA-15,agadir,HU-002,24,145.00,Chèque
+2025-06-21,AGA-2506-0023,Café Al Andalous AGA-15,Agadir,SU-001,20,2100.00,Chèque
+2025-06-22,AGA-2506-0001,Supérette Al Amal AGA-01,AGADIR,EP-001,20,28.00,Espèces
+2025-06-22,AGA-2506-0001,Supérette Al Amal AGA-01,Agadir,EP-004,2,22.50,Espèces
+2025-06-22,AGA-2506-0001,Supérette Al Amal AGA-01,AGADIR,CO-001,6,18.50,Espèces
+2025-13-05,AGA-2506-0001,Supérette Al Amal AGA-01,agadir,CO-002,10,24.00,Espèces
+2025-06-22,AGA-2506-0018,Café Bab Al Bahr AGA-22,agadir,DT-001,1,115.00,Espèces
+2025-06-22,AGA-2506-0018,Café Bab Al Bahr AGA-22,AGADIR,EP-002,12,45.00,Espèces
+2025-06-22,AGA-2506-0027,Restaurant Zitoune AGA-14,agadir,AM-001,1,68.00,Chèque
+2025-06-22,AGA-2506-0027,Restaurant Zitoune AGA-14,AGADIR,HU-001,20,89.00,Chèque
+2025-06-22,AGA-2506-0027,Restaurant Zitoune AGA-14,agadir,CF-002,1,MAD 129.00,Chèque
+2025-06-22,AGA-2506-0028,Café Bab Al Bahr AGA-17,agadir,EP-001,1,28.00,Espèces
+2025-06-22,AGA-2506-0028,Café Bab Al Bahr AGA-17,Agadir,HU-001,10,MAD 89.00,Espèces
+2025-06-23,AGA-2506-0015,Supérette Zitoune AGA-07,AGADIR,HU-002,12,145.00,Virement
+2025-06-23,AGA-2506-0015,Supérette Zitoune AGA-07,Agadir,CF-002,1,129.00,Virement
+2025-06-23,AGA-2506-0015,Supérette Zitoune AGA-07,agadir,AM-001,6,68.00,Virement
+2025-06-23,AGA-2506-0034,Café Bab Al Bahr AGA-22,agadir,HU-002,4,145.00,Espèces
+2025-06-24,AGA-2506-0037,Café Al Wifaq AGA-24,AGADIR,DT-001,10,115.00,Virement
+2025-06-24,AGA-2506-0037,Café Al Wifaq AGA-24,Agadir,EP-002,3,4500.00,Virement
+2025-06-27,AGA-2506-0024,Supérette Les Oliviers AGA-05,Agadir,EP-004,1,22.50,Virement
+2025-06-27,AGA-2506-0024,Supérette Les Oliviers AGA-05,Agadir,CF-002,2,129.00,Virement
+2025-06-27,AGA-2506-0024,Supérette Les Oliviers AGA-05,AGADIR,AM-001,3,68.00,Virement

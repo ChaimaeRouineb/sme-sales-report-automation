@@ -1,0 +1,182 @@
+date,invoice_no,customer,city,product_code,qty,unit_price_mad,payment_method
+2025-02-01,RAB-2502-0029,Hôtel Al Baraka RAB-24,rabat,CO-002,2,24.00,Carte bancaire
+2025-02-01,RAB-2502-0029,Hôtel Al Baraka RAB-24,Rabat,TH-002,3,MAD 78.00,Carte bancaire
+2025-02-01,RAB-2502-0062,Café Bab Al Bahr RAB-23,Rabat,HU-001,5,89.00,Chèque
+2025-02-01,RAB-2502-0062,Café Bab Al Bahr RAB-23,Rabat,EP-003,24,39.00,Chèque
+2025-02-02,RAB-2502-0037,Hôtel Al Andalous RAB-03,rabat,TH-001,3,42.00,Chèque
+2025-02-02,RAB-2502-0037,Hôtel Al Andalous RAB-03,rabat,EP-002,12,45.00,Chèque
+2025-02-02,RAB-2502-0037,Hôtel Al Andalous RAB-03,Rabat,HU-002,12,145.00,Chèque
+2025-02-02,RAB-2502-0037,Hôtel Al Andalous RAB-03,rabat,EP-004,20,22.50,Chèque
+2025-02-02,RAB-2502-0050,Hôtel Al Fath RAB-09,RABAT,HU-002,4,145.00,Carte bancaire
+2025/02/02,RAB-2502-0050,Hôtel Al Fath RAB-09,rabat,DT-001,12,115.00,Carte bancaire
+2025-02-02,RAB-2502-0050,Hôtel Al Fath RAB-09,rabat,TH-001,5,42.00,Carte bancaire
+2025-02-02,RAB-2502-0050,Hôtel Al Fath RAB-09,rabat,TH-003,2,25.00,Carte bancaire
+2025-02-02,RAB-2502-0058,Restaurant Al Baraka RAB-12,RABAT,SU-001,24,21.00,Virement
+2025-02-02,RAB-2502-0058,Restaurant Al Baraka RAB-12,Rabat,TH-001,4,42.00,Virement
+2025-02-02,RAB-2502-0060,Supérette Atlas RAB-16,RABAT,HU-001,2,MAD 89.00,Carte bancaire
+2025-02-02,RAB-2502-0060,Supérette Atlas RAB-16,RABAT,HU-001,2,MAD 89.00,Carte bancaire
+2025-02-03,RAB-2502-0027,Restaurant Al Baraka RAB-12,RABAT,SU-001,2,21.00,Espèces
+2025-02-03,RAB-2502-0036,Épicerie Saada RAB-02,Rabat,EP-001,24,28.00,Virement
+2025-02-03,RAB-2502-0059,Café Bab Al Bahr RAB-23,Rabat,HU-001,4,89.00,Carte bancaire
+2025/02/03,RAB-2502-0059,Café Bab Al Bahr RAB-23,RABAT,CO-001,6,18.50,Carte bancaire
+2025-02-03,RAB-2502-0059,Café Bab Al Bahr RAB-23,RABAT,HU-002,10,MAD 145.00,Carte bancaire
+2025-02-03,RAB-2502-0059,Café Bab Al Bahr RAB-23,rabat,CF-001,12,36.50,Carte bancaire
+2025-02-04,RAB-2502-0009,Restaurant Oasis RAB-19,rabat,TH-002,20,78.00,Carte bancaire
+2025-02-04,RAB-2502-0009,Restaurant Oasis RAB-19,rabat,AM-001,6,68.00,Carte bancaire
+2025-02-04,RAB-2502-0018,Café Bab Al Bahr RAB-23,Rabat,EP-001,20,28.00,Virement
+2025-02-04,RAB-2502-0018,Café Bab Al Bahr RAB-23,RABAT,TH-002,5,78.00,Virement
+2025-02-04,RAB-2502-0018,Café Bab Al Bahr RAB-23,RABAT,TH-002,5,78.00,Virement
+2025-02-04,RAB-2502-0063,Riad Majorelle RAB-01,rabat,AM-001,5,MAD 68.00,Virement
+2025-02-04,RAB-2502-0063,Riad Majorelle RAB-01,RABAT,EP-001,2,28.00,Virement
+2025-02-04,RAB-2502-0063,Riad Majorelle RAB-01,rabat,DT-001,2,115.00,Virement
+2025-02-05,RAB-2502-0021,Supérette Yasmine RAB-20,RABAT,CO-001,20,18.50,Carte bancaire
+2025-02-05,RAB-2502-0021,Supérette Yasmine RAB-20,rabat,HU-001,4,89.00,Carte bancaire
+2025-02-05,RAB-2502-0021,Supérette Yasmine RAB-20,RABAT,EP-004,2,MAD 22.50,Carte bancaire
+2025-02-05,RAB-2502-0053,Restaurant Oasis RAB-19,rabat,TH-002,6,78.00,Espèces
+2025-02-05,RAB-2502-0053,Restaurant Oasis RAB-19,RABAT,HU-002,10,MAD 145.00,Espèces
+2025-02-05,RAB-2502-0055,Épicerie Saada RAB-02,Rabat,EP-004,,22.50,Virement
+2025-02-05,RAB-2502-0055,Épicerie Saada RAB-02,rabat,CO-002,5,24.00,Virement
+2025-02-06,RAB-2502-0011,Épicerie Bab Al Bahr RAB-00,rabat,DT-001,10,115.00,Carte bancaire
+2025-02-06,RAB-2502-0017,Épicerie Assalam RAB-05,Rabat,DT-001,6,115.00,Virement
+2025-02-06,RAB-2502-0049,Hôtel Al Fath RAB-09,Rabat,TH-001,4,MAD 42.00,Chèque
+2025/02/06,RAB-2502-0049,Hôtel Al Fath RAB-09,Rabat,EP-001,2,28.00,Chèque
+2025-02-06,RAB-2502-0049,Hôtel Al Fath RAB-09,RABAT,SU-001,4,MAD 21.00,Chèque
+2025-02-06,RAB-2502-0049,Hôtel Al Fath RAB-09,rabat,CO-001,5,18.50,Chèque
+2025/02/08,RAB-2502-0039,Épicerie Saada RAB-02,Rabat,EP-001,4,28.00,Espèces
+2025/02/08,RAB-2502-0039,Épicerie Saada RAB-02,Rabat,HU-002,3,145.00,Espèces
+2025-02-08,RAB-2502-0039,Épicerie Saada RAB-02,Rabat,CO-002,2,MAD 24.00,Espèces
+2025-02-08,RAB-2502-0039,Épicerie Saada RAB-02,RABAT,EP-004,6,MAD 22.50,Espèces
+2025-02-09,RAB-2502-0012,Épicerie Bab Al Bahr RAB-00,Rabat,TH-001,2,42.00,Carte bancaire
+2025/02/09,RAB-2502-0012,Épicerie Bab Al Bahr RAB-00,Rabat,TH-002,2,78.00,Carte bancaire
+2025-02-09,RAB-2502-0012,Épicerie Bab Al Bahr RAB-00,rabat,DT-001,12,MAD 115.00,Carte bancaire
+2025-02-09,RAB-2502-0025,Épicerie Les Oliviers RAB-08,rabat,EP-002,5,45.00,Carte bancaire
+2025-02-09,RAB-2502-0025,Épicerie Les Oliviers RAB-08,RABAT,TH-002,4,78.00,Carte bancaire
+2025-02-09,RAB-2502-0061,Restaurant Oasis RAB-19,Rabat,SU-001,1,21.00,Chèque
+2025-02-09,RAB-2502-0061,Restaurant Oasis RAB-19,rabat,CF-001,3,MAD 36.50,Chèque
+2025-02-09,RAB-2502-0061,Restaurant Oasis RAB-19,Rabat,EP-001,1,28.00,Chèque
+2025-02-10,RAB-2502-0001,Supérette Atlas RAB-16,RABAT,AM-001,4,MAD 68.00,Espèces
+2025-02-10,RAB-2502-0001,Supérette Atlas RAB-16,Rabat,HU-002,12,145.00,Espèces
+2025-02-10,RAB-2502-0001,Supérette Atlas RAB-16,RABAT,SU-001,5,21.00,Espèces
+2025-02-10,RAB-2502-0020,Restaurant Oasis RAB-19,rabat,TH-001,20,42.00,Virement
+2025-02-10,RAB-2502-0020,Restaurant Oasis RAB-19,Rabat,CF-001,5,36.50,Virement
+2025-02-10,RAB-2502-0020,Restaurant Oasis RAB-19,Rabat,CF-002,20,MAD 129.00,Virement
+2025-02-10,RAB-2502-0020,Restaurant Oasis RAB-19,RABAT,AM-001,12,MAD 68.00,Virement
+,RAB-2502-0023,Hôtel Les Oliviers RAB-17,RABAT,CO-001,3,18.50,Virement
+2025-02-10,RAB-2502-0023,Hôtel Les Oliviers RAB-17,Rabat,CF-002,24,129.00,Virement
+2025-02-11,RAB-2502-0004,Riad Majorelle RAB-01,rabat,CO-002,20,24.00,Carte bancaire
+2025-02-11,RAB-2502-0004,Riad Majorelle RAB-01,RABAT,EP-002,5,MAD 45.00,Carte bancaire
+2025-02-11,RAB-2502-0004,Riad Majorelle RAB-01,RABAT,TH-002,5,78.00,Carte bancaire
+2025-02-11,RAB-2502-0004,Riad Majorelle RAB-01,RABAT,TH-002,5,78.00,Carte bancaire
+2025-02-11,RAB-2502-0028,Épicerie Bab Al Bahr RAB-00,Rabat,HU-002,3,145.00,Espèces
+2025-02-11,RAB-2502-0028,Épicerie Bab Al Bahr RAB-00,RABAT,CO-002,-2,24.00,Espèces
+2025-02-11,RAB-2502-0028,Épicerie Bab Al Bahr RAB-00,rabat,CF-002,5,129.00,Espèces
+2025-02-12,RAB-2502-0008,Épicerie Saada RAB-02,Rabat,CO-002,3,24.00,Espèces
+2025-02-12,RAB-2502-0008,Épicerie Saada RAB-02,Rabat,EP-002,1,45.00,Espèces
+2025-02-12,RAB-2502-0032,Épicerie Saada RAB-02,RABAT,CF-002,20,129.00,Carte bancaire
+2025-02-12,RAB-2502-0032,Épicerie Saada RAB-02,RABAT,AM-001,3,68.00,Carte bancaire
+2025-02-12,RAB-2502-0032,Épicerie Saada RAB-02,?,TH-001,3,42.00,Carte bancaire
+2025-02-12,RAB-2502-0032,Épicerie Saada RAB-02,RABAT,HU-002,3,145.00,Carte bancaire
+2025-02-12,RAB-2502-0046,Café Bab Al Bahr RAB-04,RABAT,AM-001,20,68.00,Espèces
+2025-02-12,RAB-2502-0046,Café Bab Al Bahr RAB-04,rabat,CF-001,3,36.50,Espèces
+2025-02-12,RAB-2502-0046,Café Bab Al Bahr RAB-04,rabat,TH-002,10,78.00,Espèces
+2025-02-12,RAB-2502-0046,Café Bab Al Bahr RAB-04,rabat,EP-004,2,22.50,Espèces
+2025-02-13,RAB-2502-0033,Supérette Yasmine RAB-20,rabat,CO-001,4,18.50,Chèque
+2025-02-13,RAB-2502-0041,Hôtel Al Wifaq RAB-14,Rabat,HU-002,4,145.00,Chèque
+2025-02-14,RAB-2502-0024,Hôtel Al Andalous RAB-03,rabat,CO-002,10,24.00,Chèque
+2025-02-14,RAB-2502-0024,Hôtel Al Andalous RAB-03,Rabat,HU-002,12,145.00,Chèque
+2025-02-14,RAB-2502-0024,Hôtel Al Andalous RAB-03,Rabat,TH-003,2,25.00,Chèque
+2025-02-14,RAB-2502-0035,Supérette Atlas RAB-16,RABAT,TH-003,6,25.00,Virement
+2025-02-14,RAB-2502-0035,Supérette Atlas RAB-16,RABAT,TH-003,6,25.00,Virement
+2025-02-14,RAB-2502-0035,Supérette Atlas RAB-16,Rabat,CF-002,2,MAD 129.00,Virement
+2025-02-14,RAB-2502-0035,Supérette Atlas RAB-16,Rabat,EP-002,2,45.00,Virement
+2025-02-14,RAB-2502-0048,Hôtel Al Wifaq RAB-14,rabat,DT-001,12,115.00,Chèque
+2025-02-14,RAB-2502-0051,Supérette Assalam RAB-15,Rabat,HU-002,10,145.00,Carte bancaire
+2025-02-14,RAB-2502-0051,Supérette Assalam RAB-15,rabat,CO-002,20,MAD 24.00,Carte bancaire
+2025-02-15,RAB-2502-0044,Épicerie Assalam RAB-05,rabat,CO-001,1,MAD 18.50,Carte bancaire
+2025-02-16,RAB-2502-0047,Café Bab Al Bahr RAB-04,rabat,EP-003,6,39.00,Virement
+2025-02-16,RAB-2502-0047,Café Bab Al Bahr RAB-04,rabat,AM-001,5,MAD 68.00,Virement
+2025-02-16,RAB-2502-0047,Café Bab Al Bahr RAB-04,RABAT,EP-002,6,45.00,Virement
+2025-02-17,RAB-2502-0030,Épicerie Saada RAB-02,Rabat,CF-001,24,MAD 36.50,Chèque
+2025-02-17,RAB-2502-0030,Épicerie Saada RAB-02,Rabat,EP-004,5,MAD 22.50,Chèque
+2025-02-17,RAB-2502-0030,Épicerie Saada RAB-02,RABAT,EP-001,20,MAD 28.00,Chèque
+2025-02-17,RAB-2502-0030,Épicerie Saada RAB-02,rabat,CO-001,5,MAD 18.50,Chèque
+2025-02-18,RAB-2502-0069,Épicerie Oasis RAB-06,RABAT,CO-001,2,18.50,Chèque
+2025-02-18,RAB-2502-0069,Épicerie Oasis RAB-06,RABAT,EP-003,10,39.00,Chèque
+2025-02-18,RAB-2502-0069,Épicerie Oasis RAB-06,RABAT,HU-002,2,MAD 145.00,Chèque
+2025/02/19,RAB-2502-0010,Riad Majorelle RAB-01,rabat,EP-003,10,MAD 39.00,Virement
+2025-02-19,RAB-2502-0010,Riad Majorelle RAB-01,rabat,TH-001,12,MAD 42.00,Virement
+2025-02-19,RAB-2502-0010,Riad Majorelle RAB-01,rabat,TH-001,12,MAD 42.00,Virement
+2025-02-19,RAB-2502-0010,Riad Majorelle RAB-01,RABAT,TH-002,5,78.00,Virement
+2025-02-19,RAB-2502-0010,Riad Majorelle RAB-01,rabat,CF-001,24,36.50,Virement
+2025-02-19,RAB-2502-0015,Hôtel Al Fath RAB-09,rabat,TH-003,20,25.00,Espèces
+2025-02-19,RAB-2502-0015,Hôtel Al Fath RAB-09,RABAT,CO-001,3,18.50,Espèces
+2025-02-19,RAB-2502-0015,Hôtel Al Fath RAB-09,Rabat,SU-001,10,21.00,Espèces
+2025-02-19,RAB-2502-0015,Hôtel Al Fath RAB-09,Rabat,SU-001,10,21.00,Espèces
+2025-02-20,RAB-2502-0031,Hôtel Al Baraka RAB-24,Rabat,HU-002,10,145.00,Espèces
+2025-02-20,RAB-2502-0031,Hôtel Al Baraka RAB-24,Rabat,CO-002,3,24.00,Espèces
+2025-02-20,RAB-2502-0045,Supérette Assalam RAB-10,rabat,CO-001,6,18.50,Chèque
+2025-02-20,RAB-2502-0045,Supérette Assalam RAB-10,Rabat,TH-002,3,78.00,Chèque
+2025-02-20,RAB-2502-0045,Supérette Assalam RAB-10,RABAT,TH-001,10,42.00,Chèque
+2025-02-20,RAB-2502-0054,Épicerie Saada RAB-02,RABAT,AM-001,2,MAD 68.00,Espèces
+2025-02-20,RAB-2502-0054,Épicerie Saada RAB-02,rabat,CF-002,10,129.00,Espèces
+2025-02-20,RAB-2502-0054,Épicerie Saada RAB-02,rabat,CF-002,10,129.00,Espèces
+2025-02-20,RAB-2502-0054,Épicerie Saada RAB-02,Rabat,DT-001,-5,MAD 115.00,Espèces
+2025-02-20,RAB-2502-0054,Épicerie Saada RAB-02,RABAT,EP-003,24,MAD 39.00,Espèces
+2025-02-20,RAB-2502-0057,Hôtel Al Wifaq RAB-14,rabat,EP-003,3,MAD 39.00,Virement
+2025-02-20,RAB-2502-0057,Hôtel Al Wifaq RAB-14,rabat,EP-003,3,MAD 39.00,Virement
+2025-02-20,RAB-2502-0057,Hôtel Al Wifaq RAB-14,Rabat,TH-002,10,78.00,Virement
+2025-02-20,RAB-2502-0065,Restaurant Oasis RAB-19,rabat,EP-002,2,45.00,Virement
+2025-02-20,RAB-2502-0065,Restaurant Oasis RAB-19,Rabat,HU-001,2,89.00,Virement
+2025-02-20,RAB-2502-0065,Restaurant Oasis RAB-19,rabat,AM-001,3,MAD 68.00,Virement
+2025-02-21,RAB-2502-0013,Épicerie Les Oliviers RAB-08,RABAT,AM-001,5,MAD 68.00,Virement
+2025-02-21,RAB-2502-0066,Épicerie Saada RAB-02,RABAT,EP-002,4,MAD 45.00,Espèces
+2025-02-22,RAB-2502-0022,Café Bab Al Bahr RAB-23,RABAT,EP-002,3,45.00,Virement
+2025-02-22,RAB-2502-0034,Épicerie Assalam RAB-05,RABAT,EP-001,12,28.00,Carte bancaire
+2025-02-22,RAB-2502-0034,Épicerie Assalam RAB-05,Rabat,EP-003,20,39.00,Carte bancaire
+2025/02/22,RAB-2502-0034,Épicerie Assalam RAB-05,RABAT,AM-001,5,68.00,Carte bancaire
+2025-02-22,RAB-2502-0034,Épicerie Assalam RAB-05,rabat,CO-002,5,24.00,Carte bancaire
+2025-02-22,RAB-2502-0038,Épicerie Les Oliviers RAB-08,rabat,TH-001,1,42.00,Espèces
+2025-02-22,RAB-2502-0038,Épicerie Les Oliviers RAB-08,Rabat,HU-001,10,89.00,Espèces
+2025-02-22,RAB-2502-0038,Épicerie Les Oliviers RAB-08,RABAT,CF-001,20,MAD 36.50,Espèces
+2025-02-22,RAB-2502-0038,Épicerie Les Oliviers RAB-08,rabat,CO-001,6,18.50,Espèces
+2025-02-22,RAB-2502-0064,Café Bab Al Bahr RAB-04,rabat,CO-001,6,18.50,Virement
+2025-02-22,RAB-2502-0064,Café Bab Al Bahr RAB-04,Rabat,AM-001,24,68.00,Virement
+2025-02-22,RAB-2502-0064,Café Bab Al Bahr RAB-04,rabat,CO-002,20,24.00,Virement
+2025-02-23,RAB-2502-0002,Riad Al Andalous RAB-11,RABAT,CF-002,4,129.00,Espèces
+2025-02-23,RAB-2502-0002,Riad Al Andalous RAB-11,RABAT,SU-001,4,21.00,Espèces
+2025-02-23,RAB-2502-0002,Riad Al Andalous RAB-11,RABAT,CO-001,1,MAD 18.50,Espèces
+2025-02-23,RAB-2502-0005,Hôtel Les Oliviers RAB-17,rabat,CF-002,6,129.00,Carte bancaire
+2025-02-23,RAB-2502-0007,Supérette Assalam RAB-15,rabat,EP-002,4,45.00,Chèque
+2025-02-23,RAB-2502-0007,Supérette Assalam RAB-15,rabat,CF-001,1,36.50,Chèque
+2025-02-23,RAB-2502-0014,Épicerie Saada RAB-02,Rabat,CO-002,10,MAD 24.00,Espèces
+2025-02-23,RAB-2502-0014,Épicerie Saada RAB-02,rabat,EP-003,5,39.00,Espèces
+2025-02-23,RAB-2502-0026,Restaurant Oasis RAB-19,Rabat,CF-002,10,129.00,Virement
+2025-02-23,RAB-2502-0026,Restaurant Oasis RAB-19,Rabat,EP-001,1,28.00,Virement
+2025-02-23,RAB-2502-0026,Restaurant Oasis RAB-19,Rabat,EP-001,1,28.00,Virement
+2025-02-23,RAB-2502-0026,Restaurant Oasis RAB-19,RABAT,CO-002,24,24.00,Virement
+2025-02-23,RAB-2502-0026,Restaurant Oasis RAB-19,Rabat,EP-002,4,MAD 45.00,Virement
+2025-02-23,RAB-2502-0056,Hôtel Oasis RAB-13,RABAT,AM-001,2,68.00,Carte bancaire
+2025-02-23,RAB-2502-0056,Hôtel Oasis RAB-13,RABAT,CO-001,20,18.50,Carte bancaire
+2025-02-23,RAB-2502-0067,Supérette Assalam RAB-10,Rabat,HU-002,5,145.00,Espèces
+2025-02-24,RAB-2502-0043,Épicerie Bab Al Bahr RAB-00,RABAT,HU-001,20,89.00,Carte bancaire
+2025-02-24,RAB-2502-0043,Épicerie Bab Al Bahr RAB-00,rabat,DT-001,1,115.00,Carte bancaire
+2025-02-24,RAB-2502-0052,Épicerie Saada RAB-02,RABAT,CF-001,1,36.50,Carte bancaire
+2025-02-24,RAB-2502-0052,Épicerie Saada RAB-02,RABAT,TH-002,3,78.00,Carte bancaire
+2025-02-24,RAB-2502-0068,Supérette Assalam RAB-15,rabat,TH-002,4,78.00,Virement
+2025-02-24,RAB-2502-0068,Supérette Assalam RAB-15,rabat,TH-003,10,MAD 25.00,Virement
+2025-02-25,RAB-2502-0006,Supérette Yasmine RAB-20,Rabat,DT-001,24,115.00,Espèces
+2025-02-25,RAB-2502-0006,Supérette Yasmine RAB-20,rabat,HU-002,3,MAD 145.00,Espèces
+2025-02-25,RAB-2502-0006,Supérette Yasmine RAB-20,RABAT,TH-003,12,25.00,Espèces
+2025-02-27,RAB-2502-0016,Épicerie Oasis RAB-06,Rabat,AM-001,20,68.00,Espèces
+2025-02-27,RAB-2502-0016,Épicerie Oasis RAB-06,rabat,TH-002,0,MAD 78.00,Espèces
+2025-02-27,RAB-2502-0016,Épicerie Oasis RAB-06,rabat,EP-004,4,22.50,Espèces
+2025-02-27,RAB-2502-0016,Épicerie Oasis RAB-06,Rabat,HU-001,2,MAD 89.00,Espèces
+2025-02-27,RAB-2502-0040,Hôtel Al Fath RAB-09,RABAT,SU-001,12,21.00,Chèque
+2025-02-27,RAB-2502-0042,Supérette Nour RAB-22,RABAT,HU-001,5,MAD 89.00,Espèces
+2025-02-27,RAB-2502-0042,Supérette Nour RAB-22,rabat,EP-003,4,,Espèces
+2025-02-27,RAB-2502-0042,Supérette Nour RAB-22,RABAT,CF-002,1,MAD 129.00,Espèces
+2025-02-28,RAB-2502-0003,Épicerie Yasmine RAB-18,rabat,CO-002,3,MAD 24.00,Virement
+2025-02-28,RAB-2502-0003,Épicerie Yasmine RAB-18,rabat,CF-002,1,129.00,Virement
+2025-02-28,RAB-2502-0003,Épicerie Yasmine RAB-18,rabat,SU-001,20,21.00,Virement
+2025/02/28,RAB-2502-0003,Épicerie Yasmine RAB-18,RABAT,HU-002,10,145.00,Virement
+2025-02-28,RAB-2502-0019,Épicerie Yasmine RAB-18,Rabat,CF-001,20,MAD 36.50,Espèces
